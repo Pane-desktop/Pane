@@ -1,0 +1,1 @@
+Install Pane - Terminal-first, open-source AI agent manager for any CLI agent, on macOS, Windows and Linux. Run multiple coding agents in parallel locally, or self-host Remote Pane to manage them from desktop or phone, with multi-agent orchestration via the runpane CLI.
